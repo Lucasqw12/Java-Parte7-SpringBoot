@@ -1,7 +1,7 @@
-# JavaBasicoParte7_SpringBootProfissional
+# Java-Parte7-SpringBoot
 
-Projetos e exercícios de Spring Boot Profissional: APIs REST, Security, JWT, Docker, microsserviços e CI/CD.
+Aplicações e práticas com Spring Boot em nível profissional, cobrindo construção de APIs REST, segurança com Spring Security e JWT, containerização com Docker, arquitetura de microsserviços e pipelines de CI/CD.
 
-## 📄 Conteúdo
-- Exercícios práticos em Java
-- Apostila de referência: `Java_Basico_Parte_7_Spring_Boot_Profissional_Security_JWT_Docker_Microservices_CICD.pdf`
+## 🌐 Materiais do projeto
+- Implementações práticas em Java
+- Guia técnico completo: `Java_Basico_Parte_7_Spring_Boot_Profissional_Security_JWT_Docker_Microservices_CICD.pdf`

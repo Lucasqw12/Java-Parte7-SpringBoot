@@ -19,7 +19,7 @@ class UsuarioCadastroService {
     }
 }
 
-public class Ex03 {
+public class Exercicio03 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         UsuarioCadastroService servico = new UsuarioCadastroService();

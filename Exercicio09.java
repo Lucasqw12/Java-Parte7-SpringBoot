@@ -9,7 +9,7 @@ class RecursoNaoEncontradoException extends RuntimeException {
     public RecursoNaoEncontradoException(String msg) { super(msg); }
 }
 
-public class Ex09 {
+public class Exercicio09 {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
 
